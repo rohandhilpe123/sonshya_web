@@ -1,7 +1,7 @@
 /********** Template CSS **********/
 :root {
     --primary: #3CB815;
-    --secondary: #F65005;
+    --secondary: #000000;
     --light: #F7F8FC;
     --dark: #111111;
 }
@@ -1060,4 +1060,312 @@ p {
 .features , .bg-blog {
     background-color: #145e34 !important;
 }
+<<<<<<< HEAD
 }
+=======
+
+----------------------------------------/* =========================
+   CONTACT SECTION
+========================= */
+
+.section-header h1 {
+    font-size: 42px;
+    color: var(--dark);
+    margin-bottom: 15px;
+}
+
+.section-header p {
+    color: var(--secondary);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.bg-primary.text-white {
+    border-radius: 12px;
+    padding: 40px !important;
+}
+
+.bg-primary h5 {
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.bg-primary p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.bg-primary p i {
+    font-size: 18px;
+}
+
+/* Contact Form */
+
+.form-control {
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    font-size: 16px;
+    color: var(--secondary);
+    background-color: #ffffff;
+}
+
+.form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 0.2rem rgba(129, 196, 8, 0.2);
+}
+
+.form-floating > .form-control {
+    height: 58px;
+}
+
+.form-floating > textarea.form-control {
+    height: 200px;
+}
+
+.form-floating > label {
+    color: var(--secondary);
+}
+
+.form-floating > .form-control:focus ~ label {
+    color: var(--primary);
+}
+
+
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.section-header h1 {
+    font-size: 42px;
+    color: var(--dark);
+    margin-bottom: 15px;
+}
+
+.section-header p {
+   color: #000000;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.bg-primary.text-white {
+    border-radius: 12px;
+    padding: 40px !important;
+}
+
+.bg-primary h5 {
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.bg-primary p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.bg-primary p i {
+    font-size: 18px;
+}
+
+/* Contact Form */
+
+.form-control {
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    font-size: 16px;
+    color: var(--secondary);
+    background-color: #ffffff;
+}
+
+.form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 0.2rem rgba(129, 196, 8, 0.2);
+}
+
+.form-floating > .form-control {
+    height: 58px;
+}
+
+.form-floating > textarea.form-control {
+    height: 200px;
+}
+
+.form-floating > label {
+    color: var(--secondary);
+}
+
+.form-floating > .form-control:focus ~ label {
+    color: var(--primary);
+}
+
+.bg-firm {
+    background-color: #155d35 !important;
+    border-radius: 8px;
+}
+
+.col-md-6 {
+    border-radius: 8px;
+}
+
+
+
+/* ========================= Happy Clients section Start ========================= */
+
+.stats-section {
+    background-color: #f5f8f2;
+    padding: 70px 0;
+}
+
+.stats-section .section-header h1 {
+    font-family: "Lora", serif;
+    font-size: 42px;
+    font-weight: 700;
+    color: #181d38;
+    margin-bottom: 15px;
+}
+
+.stats-section .section-header p {
+    font-size: 18px;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Stats Cards */
+
+.stats-card {
+    background-color: #ffffff;
+    padding: 35px 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    border-bottom: 4px solid #81c408;
+    transition: all 0.3s ease;
+}
+
+.stats-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+   background-color: #145d34;
+}
+
+.stats-card h3 {
+    font-family: "Lora", serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: #185c37;
+    margin: 0;
+}
+
+.stats-card:hover h3 {
+    color: #ffffff;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    .stats-section {
+        padding: 40px 0;
+    }
+
+    .stats-section .section-header h1 {
+        font-size: 30px;
+    }
+
+    .stats-card h3 {
+        font-size: 18px;
+    }
+}
+
+/* ========================= Happy Clients section End ========================= */
+
+
+/* <!-- Stats Section Start --> */
+
+.stats-bar-section {
+    background-color: #1e3c43;
+    padding: 50px 20px;
+    margin: 30px auto;
+    border-radius: 5px;
+}
+
+.stats-item {
+    padding: 15px;
+    text-align: center;
+}
+
+.stats-item h2 {
+    font-family: "Open Sans", sans-serif;
+    font-size: 50px;
+    font-weight: 700;
+    color: #ffc107;
+    margin-bottom: 10px;
+}
+
+.stats-item p {
+    font-size: 16px;
+    color: #ffffff;
+    margin: 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .stats-bar-section {
+        padding: 25px 15px;
+    }
+
+    .stats-item h2 {
+        font-size: 36px;
+    }
+
+    .stats-item {
+        padding: 20px 0;
+    }
+}
+
+.stats-counter {
+    font-size: 50px;
+    font-weight: 700;
+    color: #ffc107;
+    margin-bottom: 10px;
+}
+
+
+
+.stats-bar-section {
+    background-color: #1e3c43;
+    padding: 50px 20px;
+    margin: 30px auto;
+}
+
+.stats-item {
+    padding: 15px;
+    text-align: center;
+}
+
+.stats-counter {
+    font-size: 50px;
+    font-weight: 700;
+    color: #ffc107;
+    margin-bottom: 10px;
+}
+
+.stats-item p {
+    font-size: 16px;
+    color: #ffffff;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .stats-counter {
+        font-size: 36px;
+    }
+
+    .stats-item p {
+        font-size: 14px;
+    }
+}
+
+/* <!-- Stats Section End --> */
+>>>>>>> 12e755bd611c253f0fb64da4193127cfb515f579

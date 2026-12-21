@@ -112,3 +112,50 @@ document.addEventListener("DOMContentLoaded", function () {
         counters.forEach(animate);
     }
 });
+
+
+
+// <!-- Stats Section Start -->
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const counters = document.querySelectorAll(".stats-counter");
+
+    const observer = new IntersectionObserver((entries, observer) => {
+
+        entries.forEach(entry => {
+
+            if (!entry.isIntersecting) return;
+
+            const counter = entry.target;
+            const target = Number(counter.getAttribute("data-count"));
+
+            if (!Number.isFinite(target)) return;
+
+            let current = 0;
+            const duration = 1500;
+            const increment = target / (duration / 16);
+
+            function updateCounter() {
+
+                current += increment;
+
+                if (current < target) {
+                    counter.textContent = Math.floor(current);
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    counter.textContent = target;
+                }
+            }
+
+            updateCounter();
+            observer.unobserve(counter);
+        });
+
+    }, { threshold: 0.2 });
+
+    counters.forEach(counter => observer.observe(counter));
+
+});
+
+// <!-- Stats Section End -->
